@@ -1,3 +1,4 @@
 Welcome to the theia wiki!
 
-[shell][ui/ux] Undesired tabbar flickering when opening editors in main area #8410
+[shell][ui/ux] Undesired tabbar flickering when opening editors in main area #8410  
+Scroll bar that appears when there are too many terminal tabs is hard to use due to its thickness #7557  
