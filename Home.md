@@ -1,2 +1,3 @@
 Welcome to the theia wiki!
-#8410
+
+[shell][ui/ux] Undesired tabbar flickering when opening editors in main area #8410
