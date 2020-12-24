@@ -5,4 +5,6 @@ Scroll bar that appears when there are too many terminal tabs is hard to use due
 Code folding state should persist when closing & opening files #8782  
 Cursor jumps when adding a new line #8718  
 Regression when setting the app name for electron #8701  
+SelectAll/Copy/Paste Keyboard Shortcuts are not working within DevTools and native input and file dialogs
+#8654  
  
