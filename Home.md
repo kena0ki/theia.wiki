@@ -3,5 +3,6 @@ Welcome to the theia wiki!
 [shell][ui/ux] Undesired tabbar flickering when opening editors in main area #8410  
 Scroll bar that appears when there are too many terminal tabs is hard to use due to its thickness #7557 
 Code folding state should persist when closing & opening files #8782  
+Cursor jumps when adding a new line #8718  
 
  
