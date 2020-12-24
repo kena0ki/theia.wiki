@@ -7,4 +7,5 @@ Cursor jumps when adding a new line #8718
 Regression when setting the app name for electron #8701  
 SelectAll/Copy/Paste Keyboard Shortcuts are not working within DevTools and native input and file dialogs
 #8654  
+Regression when opening an .MD file in editor: I can see two tabs for one editor #8511  
  
