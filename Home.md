@@ -9,4 +9,4 @@ SelectAll/Copy/Paste Keyboard Shortcuts are not working within DevTools and nati
 #8654  
 Regression when opening an .MD file in editor: I can see two tabs for one editor #8511  
 unexpected refresh of a webview #8251  
- 
+[monaco] Open recent workspace command is broken if editor has the focus #8001  
